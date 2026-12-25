@@ -174,7 +174,7 @@ export function InteractiveDemoPage() {
               Live Multi-Agent Flow &amp; Pipeline Demo
             </h1>
             <p className="mt-1.5 max-w-3xl text-sm text-slate-300">
-              Play through 4 realistic incident scenarios mapped directly to PRD Acceptance Scenarios (#25, #26, #27/#28, #30/#32). Watch all <strong>14 workflow steps</strong>, <strong>3 pipelines</strong>, and <strong>all 17 agents</strong> coordinate in real time — including human approval gates, verifier vetoes, auto-rollback, and prompt-injection defense.
+              Play through 4 realistic incident scenarios to see how <strong>14 workflow steps</strong>, <strong>3 pipelines</strong>, and <strong>all 17 agents</strong> coordinate in real time — including human approval gates, verifier vetoes, auto-rollback, and prompt-injection defense.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-2">
@@ -534,7 +534,7 @@ export function InteractiveDemoPage() {
             </h2>
           </div>
           <span className="text-xs text-slate-400">
-            Not every incident runs every specialist (PRD §5.2)
+            Not every incident runs every specialist
           </span>
         </div>
 

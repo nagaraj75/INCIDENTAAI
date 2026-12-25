@@ -236,7 +236,7 @@ export default function App() {
                 INCIDENTA <span className="text-cyan-400">AI</span>
               </div>
               <div className="hidden font-mono text-[10px] text-slate-400 sm:block">
-                PRD v1.0 Hub
+                Autonomous Incident Ops
               </div>
             </div>
           </button>
@@ -275,7 +275,7 @@ export default function App() {
               className="flex items-center gap-2 rounded-lg border border-slate-700/90 bg-slate-900/80 px-3 py-1.5 text-xs text-slate-300 transition hover:border-cyan-400/60 hover:text-slate-100"
             >
               <Search className="h-3.5 w-3.5 text-cyan-400" />
-              <span className="hidden xl:inline">Search PRD...</span>
+              <span className="hidden xl:inline">Search platform...</span>
               <kbd className="hidden rounded border border-slate-700 bg-slate-950 px-1.5 py-0.5 font-mono text-[10px] text-slate-400 sm:inline">
                 ⌘K
               </kbd>
@@ -422,9 +422,8 @@ export default function App() {
                     Detect. Diagnose. Resolve. Learn.
                   </p>
                   <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
-                    {DOCUMENT_META.title} —{' '}
-                    <strong className="text-slate-100">{DOCUMENT_META.subtitle}</strong>.
-                    Navigate smoothly across dedicated hubs for the live multi-agent simulation, workflows &amp; pipelines, all 17 agents, safety governance, functional requirements, and roadmap—preserving 100% of the PRD.
+                    <strong className="text-slate-100">{DOCUMENT_META.subtitle}.</strong>{' '}
+                    An AI-native incident operations platform that transforms production incident response from fragmented manual triage into coordinated, evidence-based investigation and controlled autonomous recovery.
                   </p>
 
                   {/* Primary Action Cards */}
@@ -522,7 +521,7 @@ export default function App() {
                   <span className="text-sm font-semibold text-slate-100">Document Control</span>
                   <span className="inline-flex items-center gap-1.5 font-mono text-[10px] text-emerald-300">
                     <ShieldCheck className="h-3.5 w-3.5" />
-                    Zero-Data-Loss PRD
+                    Version 1.0 Baseline
                   </span>
                 </div>
                 <div className="grid grid-cols-1 divide-y divide-slate-800/70 sm:grid-cols-2 sm:divide-y-0">
@@ -760,10 +759,10 @@ export default function App() {
               <img src="/logo.png" alt="INCIDENTA AI" className="h-8 w-8 rounded-lg object-cover" />
               <div>
                 <div className="font-semibold text-slate-200">
-                  INCIDENTA AI — Interactive PRD Hub &amp; Live Demo
+                  INCIDENTA AI — Detect. Diagnose. Resolve. Learn.
                 </div>
                 <div className="text-[11px] text-slate-500">
-                  Source: INCIDENTA_AI_PRD.docx (Version 1.0 • 14 pages • 24 December 2026)
+                  Autonomous Root Cause &amp; Incident Resolution • Version 1.0 • 24 December 2026
                 </div>
               </div>
             </div>
